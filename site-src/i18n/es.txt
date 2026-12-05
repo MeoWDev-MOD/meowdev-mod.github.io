@@ -879,8 +879,8 @@ El paquete es gratuito y nació para ayudar a la comunidad, en especial al públ
 Cómo instalar
 @@ bef8e87392
 1. Descarga el paquete
-@@ e1ed0f3004
-Haz clic en "Descargar el paquete JNX" y la descarga del archivo .zip empieza al instante.
+@@ bfdf34ffb9
+Haz clic en "Descargar el paquete JNX" para abrir la versión más reciente en GitHub. En "Assets", descarga el archivo .zip de JNX.
 @@ f3f71f274d
 2. Extrae en la tarjeta SD
 @@ 760b6a2fcb

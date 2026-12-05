@@ -877,8 +877,8 @@ The pack is free and was created to help the community, especially Brazilian use
 How to install
 @@ bef8e87392
 1. Download the pack
-@@ e1ed0f3004
-Click "Download the JNX pack" and the .zip file download starts right away.
+@@ bfdf34ffb9
+Click "Download the JNX pack" to open the latest version on GitHub. Under "Assets", download the JNX .zip file.
 @@ f3f71f274d
 2. Extract it to the SD card
 @@ 760b6a2fcb
