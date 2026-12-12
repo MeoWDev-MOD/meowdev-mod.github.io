@@ -225,8 +225,8 @@ PS5 не выводит изображение?
 <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>V1, V2, Lite и OLED
 @@ 55846d2dee
 <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Потом используйте геймпад PS5 на Switch с <a href="/Control-PS-5/">Control PS-5</a> — бесплатным приложением, которое мы сделали
-@@ 3c572bf01b
-<svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Homebrew на португальском в сборке <a href="https://github.com/MeoWDev-MOD/JNX" target="_blank" rel="noopener">JNX</a>, тоже бесплатно
+@@ 92d7fb702a
+<svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Homebrew на португальском в сборке <a href="/JNX/">JNX</a>, тоже бесплатно
 @@ 69ad2decbc
 Switch 2 пока не прошивается.
 @@ 191eb4ceb4

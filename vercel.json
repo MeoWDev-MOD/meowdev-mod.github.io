@@ -120,7 +120,7 @@
     },
     {
       "source": "/jnx",
-      "destination": "https://github.com/MeoWDev-MOD/JNX",
+      "destination": "/JNX/",
       "permanent": false
     },
     {

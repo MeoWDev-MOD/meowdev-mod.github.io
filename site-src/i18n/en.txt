@@ -223,8 +223,8 @@ Promotion · Nintendo Switch 1
 <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>V1, V2, Lite and OLED
 @@ 55846d2dee
 <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Afterwards, use the PS5 controller on the Switch with <a href="/Control-PS-5/">Control PS-5</a>, the free app we made
-@@ 3c572bf01b
-<svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Homebrews in Portuguese in the <a href="https://github.com/MeoWDev-MOD/JNX" target="_blank" rel="noopener">JNX</a> pack, also free
+@@ 92d7fb702a
+<svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Homebrews in Portuguese in the <a href="/JNX/">JNX</a> pack, also free
 @@ 69ad2decbc
 The Switch 2 cannot be unlocked yet.
 @@ 191eb4ceb4

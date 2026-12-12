@@ -68,7 +68,7 @@
       "description": "Бесплатная сборка для прошивки N-Switch, проще и удобнее для пользователя. Включает Atmosphère, hekate, переводы, читы, темы и JNX Updater — всё на португальском.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "N-Switch (Atmosphère / HOS)",
-      "softwareVersion": "23.5.0-3",
+      "softwareVersion": "23.6.0-0",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -250,10 +250,10 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
       <h1><strong style="color:var(--accent)">JNX</strong> — бесплатная сборка для вашей Switch</h1>
       <p class="lead">Всё на португальском: переводы игр, читы, темы, приложения и полная прошивка — проще и удобнее для пользователя.</p>
       <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center" id="download">
-        <a class="b p big" href="https://github.com/MeoWDev-MOD/JNX/releases/latest" target="_blank" rel="noopener">
+        <a class="b p big" href="https://github.com/MeoWDev-MOD/JNX/releases/latest" target="_blank" rel="noopener" data-ultima-versao>
           <svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Скачать сборку JNX
         </a>
-        <a class="b big" href="https://github.com/MeoWDev-MOD/JNX/releases" target="_blank" rel="noopener">
+        <a class="b big" href="https://github.com/MeoWDev-MOD/JNX" target="_blank" rel="noopener">
           <svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> Смотреть на GitHub
         </a>
       </div>
@@ -361,5 +361,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
     <p style="margin-top:6px">Это независимый и бесплатный проект. Все марки принадлежат своим владельцам.</p>
   </div>
 </footer>
+<script>/* Baixar o pacote JNX: troca o link pelo zip da última versão publicada no GitHub. Se a consulta falhar, fica a página da última versão. */
+(function(){var b=document.querySelector("[data-ultima-versao]");if(!b||!window.fetch)return;fetch("https://api.github.com/repos/MeoWDev-MOD/JNX/releases/latest",{headers:{Accept:"application/vnd.github+json"}}).then(function(r){return r.ok?r.json():null}).then(function(r){var l=r&&r.assets||[];for(var i=0;i<l.length;i++){if(/\.zip$/i.test(l[i].name)&&l[i].browser_download_url){b.href=l[i].browser_download_url;b.removeAttribute("target");return}}}).catch(function(){})})();</script>
 </body>
 </html>

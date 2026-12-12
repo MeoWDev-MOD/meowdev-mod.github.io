@@ -225,8 +225,8 @@ Promoción · Nintendo Switch 1
 <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>V1, V2, Lite y OLED
 @@ 55846d2dee
 <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Después, usa el control de PS5 en el Switch con <a href="/Control-PS-5/">Control PS-5</a>, la app gratis que hicimos
-@@ 3c572bf01b
-<svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Homebrews en portugués en el paquete <a href="https://github.com/MeoWDev-MOD/JNX" target="_blank" rel="noopener">JNX</a>, también gratis
+@@ 92d7fb702a
+<svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Homebrews en portugués en el paquete <a href="/JNX/">JNX</a>, también gratis
 @@ 69ad2decbc
 El Switch 2 todavía no tiene desbloqueo.
 @@ 191eb4ceb4

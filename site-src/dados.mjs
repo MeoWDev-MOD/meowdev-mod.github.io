@@ -24,7 +24,7 @@ export const PROJETOS = [
   {
     id: "jnx", nome: "JNX", grupo: "switch", cats: ["switch"], tipo: "gratis", selo: "Homebrews grátis",
     texto: "Pacote de homebrews para Nintendo Switch, em português do Brasil.",
-    curto: "Homebrews em português", href: "https://github.com/MeoWDev-MOD/JNX", externo: true, cta: "Ver no GitHub", mini: "/img/mini-jnx.webp",
+    curto: "Homebrews em português", href: "/JNX/", cta: "Abrir o site", mini: "/img/mini-jnx.webp",
     midia: { img: "/img/jnx-640.webp", srcset: "/img/jnx-640.webp 640w, /img/jnx-1120.webp 1120w", w: 1120, h: 630 },
   },
   {

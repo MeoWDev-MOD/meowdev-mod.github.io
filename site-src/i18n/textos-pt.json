@@ -570,9 +570,9 @@
   "pt": "<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg>Depois, use o controle de PS5 no Switch com o <a href=\"/Control-PS-5/\">Control PS-5</a>, o app grátis que a gente fez"
  },
  {
-  "k": "3c572bf01b",
+  "k": "92d7fb702a",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg>Homebrews em português no pacote <a href=\"https://github.com/MeoWDev-MOD/JNX\" target=\"_blank\" rel=\"noopener\">JNX</a>, também grátis"
+  "pt": "<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg>Homebrews em português no pacote <a href=\"/JNX/\">JNX</a>, também grátis"
  },
  {
   "k": "812ea910ee",
@@ -648,11 +648,6 @@
   "k": "c92d51e5fa",
   "pagina": "index.html",
   "pt": "Pacote de homebrews para Nintendo Switch, em português do Brasil."
- },
- {
-  "k": "d2239477a4",
-  "pagina": "index.html",
-  "pt": "Ver no GitHub<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
  },
  {
   "k": "23fb9195c6",
