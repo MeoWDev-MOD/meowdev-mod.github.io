@@ -183,6 +183,9 @@ a:hover>.go svg,.go:hover svg{transform:translateX(4px)}
 .hero .cta{margin-bottom:0}
 .local{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border-radius:99px;font-size:13px;font-weight:700;color:var(--muted);background:var(--surface);border:1px solid var(--line)}
 .local svg{width:16px;height:16px;color:var(--accent)}
+.selo-fw{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:7px 16px 7px 12px;border-radius:99px;font-size:14.5px;font-weight:700;line-height:1.35;color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent);border:1px solid color-mix(in srgb,var(--ok) 40%,transparent)}
+.selo-fw svg{width:18px;height:18px;flex:none}
+.selo-fw b{font-weight:800}
 /* cartão da promoção do desbloqueio */
 .card_box{position:relative;width:min(390px,100%);margin:0 auto;padding:22px;border-radius:30px;color:#f3f0ff;background:linear-gradient(170deg,rgba(58,56,86,.62),rgb(24,20,48));box-shadow:0 25px 50px rgba(0,0,0,.45),0 0 0 1px rgba(167,139,250,.22);transition:transform .3s}
 @media (hover:hover){.card_box:hover{transform:scale(.985)}}

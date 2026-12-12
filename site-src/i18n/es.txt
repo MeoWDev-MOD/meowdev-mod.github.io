@@ -819,12 +819,12 @@ Descarga JNX, paquete gratuito de desbloqueo para N-Switch, con interfaz en port
 paquete de desbloqueo switch, JNX, paquete JNX, desbloqueo switch gratis, custom firmware switch, atmosphere switch, homebrew switch, paquete de desbloqueo gratis, desbloqueo N-Switch, switch desbloqueado, CFW switch, JNX Updater, paquete switch portugués
 @@ 92082d56ca
 JNX — Paquete de desbloqueo gratuito para N-Switch
-@@ f7662f9687
-Paquete gratuito, en portugués, con traducciones, trucos, temas y apps. Más fácil y práctico para el usuario final. Descárgalo y ponlo en la tarjeta SD.
+@@ 6e17505d72
+Paquete gratuito y 100% compatible con el firmware 23.6.0, en portugués, con traducciones, trucos, temas y apps. Más fácil y práctico para el usuario final.
+@@ 4a6e5c4ec9
+Paquete <b>100% compatible</b> con el firmware 23.6.0
 @@ 0ad87e908e
 Pantalla de inicio de hekate en el JNX Pack
-@@ aefe333d0f
-Paquete gratuito, en portugués, con traducciones, trucos, temas y apps. Más fácil y práctico para el usuario final.
 @@ 804a907704
 Paquete gratuito de desbloqueo para N-Switch, más fácil y práctico para el usuario final. Incluye Atmosphère, hekate, traducciones, trucos, temas y JNX Updater, todo en portugués.
 @@ d2529212f3

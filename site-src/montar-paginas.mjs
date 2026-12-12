@@ -246,7 +246,9 @@ const loja = () => JSON.parse(readFileSync(path.join(aqui, "paginas", "home.json
 
 // Desbloqueio de Switch: preço e vídeo da página /desbloqueio-switch/ e do JSON-LD dela.
 // Na página, {{d:precoTela}} e {{video:id}} viram estes valores. A página inicial e as traduções têm o preço escrito à parte.
+// firmware: o mais novo que o JNX desbloqueia; aparece no selo da página, na prévia do link e na miniatura (img/og-desbloqueio.jpg, refazer à mão).
 export const DESBLOQUEIO = {
+  firmware: "23.6.0",
   preco: "319.90", precoTela: "R$ 319,90", precoAntigo: "R$ 490,00", parcelas: 3, parcelaTela: "R$ 106,63",
   video: { id: "PDOh3pps97o", titulo: "Como é feito o desbloqueio do Nintendo Switch OLED: método Kamikaze, passo a passo", data: "2025-11-16T18:51:52-08:00", duracao: "PT10M24S" },
 };
@@ -295,11 +297,11 @@ const PAGINAS = [
     zap: "Olá, Tech MeoW! Vim pela página do desbloqueio e quero desbloquear meu Nintendo Switch por R$ 319,90.",
     // ?v= muda quando a imagem muda: o WhatsApp e o Instagram guardam a miniatura antiga pelo endereço da imagem
     imagem: `${SITE}/img/og-desbloqueio.jpg?v=${marca("img/og-desbloqueio.jpg")}`,
-    imagemAlt: "Desbloqueio de Nintendo Switch no Rio: de R$ 490,00 por apenas R$ 319,90 em até 3x sem juros, com 1 ano de garantia e suporte vitalício",
+    imagemAlt: `Desbloqueio de Nintendo Switch no Rio: de R$ 490,00 por apenas R$ 319,90 em até 3x sem juros, com 1 ano de garantia, suporte vitalício e 100% compatível com o firmware ${DESBLOQUEIO.firmware}`,
     titulo: "Desbloqueio de Nintendo Switch no RJ por R$ 319,90 | Tech MeoW",
     descricao: "Desbloqueio de Switch V1, V2, Lite e OLED no Rio: de R$ 490,00 por R$ 319,90 em até 3x sem juros. 1 ano de garantia, suporte vitalício e coleta em todo o RJ.",
     keywords: "desbloqueio de Nintendo Switch, desbloqueio de Switch no RJ, desbloquear Switch, desbloqueio Switch Rio de Janeiro, desbloqueio Switch OLED, desbloqueio Switch Lite, desbloqueio Switch V1, desbloqueio Switch V2, Switch desbloqueado, método Kamikaze, kamikaze Switch OLED, pacote JNX, desbloqueio de Switch com garantia, coleta de videogame no Rio, Engenho da Rainha, Zona Norte",
-    og: { titulo: "Desbloqueio de Nintendo Switch: de R$ 490,00 por R$ 319,90", descricao: "Em até 3x sem juros, enquanto durarem os chips. Pacote JNX da Tech MeoW, 1 ano de garantia, suporte vitalício e coleta em todo o Rio." },
+    og: { titulo: "Desbloqueio de Nintendo Switch: de R$ 490,00 por R$ 319,90", descricao: `100% compatível com o firmware ${DESBLOQUEIO.firmware}: a primeira assistência do Rio a desbloquear nessa versão. Em até 3x sem juros, enquanto durarem os chips, com 1 ano de garantia e suporte vitalício.` },
     jsonld: (corpo) => {
       const url = `${SITE}/desbloqueio-switch/`;
       const v = DESBLOQUEIO.video;
@@ -309,7 +311,7 @@ const PAGINAS = [
           loja(),
           {
             "@type": "Service", "@id": `${url}#servico`, name: "Desbloqueio de Nintendo Switch", serviceType: "Desbloqueio de videogame",
-            description: "Desbloqueio de qualquer modelo do Nintendo Switch 1 (V1, V2, Lite e OLED, no OLED pelo método Kamikaze) com o pacote JNX, criado pela Tech MeoW. 1 ano de garantia, suporte vitalício e coleta em todo o Rio de Janeiro.",
+            description: `Desbloqueio de qualquer modelo do Nintendo Switch 1 (V1, V2, Lite e OLED, no OLED pelo método Kamikaze) com o pacote JNX, criado pela Tech MeoW e 100% compatível com o firmware ${DESBLOQUEIO.firmware}. 1 ano de garantia, suporte vitalício e coleta em todo o Rio de Janeiro.`,
             url, image: `${SITE}/img/desbloqueio-900.webp`, provider: { "@id": `${SITE}/#loja` },
             areaServed: [{ "@type": "City", name: "Rio de Janeiro" }, { "@type": "Country", name: "Brasil" }],
             offers: {

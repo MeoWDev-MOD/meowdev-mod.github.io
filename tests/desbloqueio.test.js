@@ -71,3 +71,16 @@ test("Instagram, vídeo e endereço certos; sem marcador esquecido", () => {
   assert.ok(html.includes('<link rel="canonical" href="https://techmeow.app/desbloqueio-switch/">'));
   assert.doesNotMatch(html, /\{\{/);
 });
+
+test("o firmware compatível é o mesmo no selo, na prévia do link e na página do JNX", () => {
+  const fw = DESBLOQUEIO.firmware;
+  assert.match(fw, /^\d+\.\d+\.\d+$/);
+  assert.ok(main.includes(`<b>100% compatível</b> com o firmware ${fw}`), "selo no topo da página");
+  assert.ok(main.includes(`a desbloquear no firmware ${fw}`), "frase da primeira assistência do Rio");
+  const og = html.match(/<meta property="og:description" content="([^"]*)"/)[1];
+  assert.ok(og.startsWith(`100% compatível com o firmware ${fw}`), "prévia do link (WhatsApp)");
+  assert.match(html, /og-desbloqueio\.jpg\?v=\w+/, "miniatura com ?v= para o WhatsApp buscar a nova");
+  const jnx = readFileSync(new URL("../JNX/index.html", import.meta.url), "utf8");
+  assert.ok(jnx.includes(`<b>100% compatível</b> com o firmware ${fw}`), "selo na página do JNX");
+  assert.ok(jnx.includes(`"softwareVersion": "${fw}-`), "versão do pacote na página do JNX é do mesmo firmware");
+});

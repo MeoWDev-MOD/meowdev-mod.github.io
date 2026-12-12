@@ -817,12 +817,12 @@ Download JNX, a free unlocking pack for N-Switch, with an interface in Portugues
 switch unlocking pack, JNX, JNX pack, free switch unlocking, switch custom firmware, atmosphere switch, homebrew switch, free unlocking pack, N-Switch unlocking, unlocked switch, switch CFW, JNX Updater, switch pack portuguese
 @@ 92082d56ca
 JNX — Free unlocking pack for N-Switch
-@@ f7662f9687
-Free pack, in Portuguese, with translations, cheats, themes and apps. Easier and more practical for the end user. Download it and put it on the SD card.
+@@ 6e17505d72
+Free pack, 100% compatible with firmware 23.6.0, in Portuguese, with translations, cheats, themes and apps. Easier and more practical for the end user.
+@@ 4a6e5c4ec9
+Pack <b>100% compatible</b> with firmware 23.6.0
 @@ 0ad87e908e
 hekate home screen in the JNX Pack
-@@ aefe333d0f
-Free pack, in Portuguese, with translations, cheats, themes and apps. Easier and more practical for the end user.
 @@ 804a907704
 Free unlocking pack for N-Switch, easier and more practical for the end user. Includes Atmosphère, hekate, translations, cheats, themes and JNX Updater, all in Portuguese.
 @@ d2529212f3

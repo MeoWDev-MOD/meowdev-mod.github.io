@@ -2160,19 +2160,14 @@
   "pt": "JNX — Pacote de desbloqueio gratuito para N-Switch"
  },
  {
-  "k": "f7662f9687",
+  "k": "6e17505d72",
   "pagina": "JNX/index.html",
-  "pt": "Pacote gratuito, em português, com traduções, macetes, temas e apps. Mais fácil e prático para o usuário final. Baixe e coloque no cartão SD."
+  "pt": "Pacote gratuito e 100% compatível com o firmware 23.6.0, em português, com traduções, macetes, temas e apps. Mais fácil e prático para o usuário final."
  },
  {
   "k": "0ad87e908e",
   "pagina": "JNX/index.html",
   "pt": "Tela inicial do hekate no JNX Pack"
- },
- {
-  "k": "aefe333d0f",
-  "pagina": "JNX/index.html",
-  "pt": "Pacote gratuito, em português, com traduções, macetes, temas e apps. Mais fácil e prático para o usuário final."
  },
  {
   "k": "1a3b709b95",
@@ -2203,6 +2198,11 @@
   "k": "dfad7f60b4",
   "pagina": "JNX/index.html",
   "pt": "O <strong style=\"color:var(--accent)\">JNX</strong> é o pacote gratuito para o seu Switch"
+ },
+ {
+  "k": "4a6e5c4ec9",
+  "pagina": "JNX/index.html",
+  "pt": "Pacote <b>100% compatível</b> com o firmware 23.6.0"
  },
  {
   "k": "7bfc664652",
